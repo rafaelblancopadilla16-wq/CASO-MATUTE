@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="arttitle artdesc">
+<title id="arttitle">Paisaje gráfico de un pueblo andaluz</title>
+<desc id="artdesc">Ilustración original y simbólica de casas, campanario y campos. No representa una ubicación concreta.</desc>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#90a5a3" stroke-opacity=".14"/></pattern></defs>
+<rect width="900" height="300" fill="url(#grid)"/>
+<circle cx="711" cy="68" r="37" fill="#d39a67"/>
+<g fill="none" stroke="#819b98" stroke-width="2"><path d="M0 166 Q160 109 317 164 T620 142 T900 135"/><path d="M0 183 Q160 128 317 177 T620 156 T900 150"/></g>
+<g fill="#e1d8c5" stroke="#20363c" stroke-width="3">
+<path d="M28 220v-49l45-24 46 24v49z"/><path d="M111 220v-65l45-22 49 22v65z"/>
+<path d="M195 220v-46l36-18 40 18v46z"/><path d="M271 220v-69l53-23 51 23v69z"/>
+<path d="M374 220v-54l46-22 46 22v54z"/><path d="M473 220v-78l30-18 32 18v78z"/>
+<path d="M487 130V86l16-18 17 18v44z"/><path d="M540 220v-52l47-23 47 23v52z"/>
+<path d="M632 220v-63l48-21 49 21v63z"/><path d="M733 220v-46l40-20 40 20v46z"/>
+<path d="M811 220v-59l44-20 44 20v59z"/>
+</g>
+<g fill="#40595d"><path d="M55 220v-24h13v24zm87-31v-19h12v19zm158 2v-20h13v20zm109 29v-29h14v29zm87-101V94q7-11 14 0v25zm177 68v-21h13v21zm172 4v-20h13v20z"/></g>
+<path d="M0 222 Q220 207 450 227 T900 221 V300H0Z" fill="#304b4d"/>
+<g fill="none" stroke="#718984" stroke-width="1.5"><path d="M0 256Q200 230 440 251T900 245"/><path d="M0 274Q200 244 440 267T900 260"/><path d="M0 294Q200 261 440 283T900 277"/></g>
+</svg>

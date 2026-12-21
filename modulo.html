@@ -1,0 +1,79 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Archivo interactivo del caso Matute</title><style>
+*{box-sizing:border-box} :root{color-scheme:light;--ink:#172b32;--muted:#4b6065;--paper:#f5f0e5;--accent:#a13c22;--line:#c8c0af}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.55}
+main{max-width:980px;margin:auto;padding:clamp(20px,5vw,60px)}
+.eyebrow{font-size:.72rem;font-weight:750;letter-spacing:.17em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3,p{margin:0 0 .75em} h1,h2,h3{font-family:Georgia,serif;line-height:1.08;font-weight:500}
+h1{font-size:clamp(2.5rem,7vw,5.5rem);max-width:850px;letter-spacing:-.055em}
+h2{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:-.035em} h3{font-size:1.55rem}
+.lead{font-size:clamp(1rem,2.3vw,1.35rem);max-width:720px;color:var(--muted)}
+.hero{background:#20363c;color:#f5f0e5;border-radius:4px;overflow:hidden;margin:22px 0 34px}
+.hero svg{display:block;width:100%;height:auto}.caption{font-size:.78rem;color:var(--muted);margin:8px 0 22px}
+section{border-top:1px solid var(--line);padding:26px 0}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:3px;padding:10px 15px;background:transparent;color:var(--ink)}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.panel{border-left:4px solid var(--accent);padding:18px 20px;background:#eae3d5;min-height:145px}
+.date{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);font-weight:750}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{padding:18px;border:1px solid var(--line)}.stat strong{display:block;font:500 2.8rem Georgia,serif;color:var(--accent)}
+.sound{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.wave{display:flex;gap:3px;align-items:center;height:44px}
+.wave i{width:3px;background:var(--accent);border-radius:3px;height:var(--h);opacity:.8}
+audio{max-width:100%;width:320px} footer{font-size:.8rem;color:var(--muted)}
+</style></head><body><main><section aria-labelledby="timeline-title">
+<p class="eyebrow">01 · Archivo</p>
+<h2 id="timeline-title">Una historia en cuatro momentos</h2>
+<p>Selecciona una fecha para recorrer los hechos y sus consecuencias.</p>
+<div class="tabs" aria-label="Fechas de la cronología">
+<button type="button" aria-pressed="true" data-i="0">Dic. 2015</button>
+<button type="button" aria-pressed="false" data-i="1">2016–2017</button>
+<button type="button" aria-pressed="false" data-i="2">Dic. 2018</button>
+<button type="button" aria-pressed="false" data-i="3">Mar. 2019</button>
+</div>
+<div class="panel" aria-live="polite">
+<p class="date" id="date">8 de diciembre de 2015</p>
+<h3 id="event">La intervención</h3>
+<p id="detail">La Guardia Civil acudió a una vivienda de Montalbán tras una alerta. Tres agentes resultaron heridos. Uno de ellos sufrió lesiones de extrema gravedad.</p>
+</div>
+<p class="caption">Fuentes de la cronología · Audiencia Provincial de Córdoba, sentencia 149/2019, y Servicio Andaluz de Salud.</p>
+</section>
+<section aria-labelledby="numbers-title">
+<p class="eyebrow">02 · Consecuencias</p>
+<h2 id="numbers-title">La duración de las lesiones</h2>
+<div class="stats">
+<div class="stat"><strong>528</strong>Días impeditivos para el agente con las lesiones más graves</div>
+<div class="stat"><strong>23</strong>Días de ingreso hospitalario recogidos en la sentencia</div>
+<div class="stat"><strong>3</strong>Agentes heridos en total</div>
+</div>
+<div style="margin-top:20px">
+<svg viewBox="0 0 560 105" role="img" aria-labelledby="bars-title" style="width:100%;height:auto">
+<title id="bars-title">Comparación de 528 días impeditivos y 23 días de hospitalización</title>
+<g fill="#172b32" font-family="system-ui,sans-serif" font-size="15"><text x="0" y="16">Días impeditivos · 528</text><text x="0" y="67">Ingreso hospitalario · 23</text></g>
+<g fill="#d7cebe"><rect x="0" y="25" width="550" height="13" rx="3"/><rect x="0" y="76" width="550" height="13" rx="3"/></g>
+<rect x="0" y="25" width="550" height="13" rx="3" fill="#a13c22"/>
+<rect x="0" y="76" width="24" height="13" rx="3" fill="#40595d"/>
+</svg>
+</div>
+<p class="caption">Datos de hechos probados de la sentencia 149/2019. El ingreso se recoge dentro del periodo de curación.</p>
+</section>
+<section aria-labelledby="sound-title">
+<p class="eyebrow">03 · Escucha</p>
+<h2 id="sound-title">Interludio de memoria</h2>
+<p>Una breve composición original acompaña la lectura. Son tonos abstractos creados para esta pieza.</p>
+<div class="sound">
+<div class="wave" aria-hidden="true"><i style="--h:12px"></i><i style="--h:24px"></i><i style="--h:36px"></i><i style="--h:18px"></i><i style="--h:40px"></i><i style="--h:27px"></i><i style="--h:13px"></i><i style="--h:30px"></i><i style="--h:19px"></i></div>
+<audio controls preload="none" src="interludio.mp3">Tu navegador no admite audio.</audio>
+</div>
+</section><footer>Fuentes · Sentencia 149/2019, Audiencia Provincial de Córdoba. Servicio Andaluz de Salud.</footer></main><script>
+const events=[
+['8 de diciembre de 2015','La intervención','La Guardia Civil acudió a una vivienda de Montalbán tras una alerta. Tres agentes resultaron heridos. Uno de ellos sufrió lesiones de extrema gravedad.'],
+['2016–2017','La recuperación','La sentencia recoge 528 días impeditivos para el agente con las lesiones más graves, además de secuelas físicas y psicológicas.'],
+['18 de diciembre de 2018','Una pintura para Vivencias UCI','El Hospital de Montilla acogió la entrega de una pintura de Antonio Briega destinada a la portada del libro Vivencias UCI, según el Servicio Andaluz de Salud.'],
+['27 de marzo de 2019','La sentencia','La Audiencia Provincial de Córdoba dictó la sentencia 149/2019. Las penas de prisión impuestas en esa resolución sumaban 34 años.']
+];
+document.querySelectorAll('[data-i]').forEach(b=>b.addEventListener('click',()=>{
+document.querySelectorAll('[data-i]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+const e=events[Number(b.dataset.i)];['date','event','detail'].forEach((id,i)=>document.getElementById(id).textContent=e[i]);
+}));
+</script></body></html>
